@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Random Ism Tanlovchi</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top-controls">
+      <h1>Random Ism Tanlovchi</h1>
+      <div class="control-buttons">
+        <button class="btn start-btn" title="Aylantirishni boshlash">Start</button>
+        <button class="btn stop-btn" title="Aylantirishni to‘xtatish" disabled>Stop</button>
+      </div>
+    </header>
+
+    <section class="main-area">
+      <section class="left-col">
+        <div class="display-card">
+          <div class="display-header">Random chiqish paneli</div>
+          <div class="random-display" aria-live="polite">
+            <div class="spinner" aria-hidden="true"></div>
+            <div class="display-name muted">Hech qanday ism yo'q</div>
+          </div>
+          <div class="display-footer">
+            <span class="label">Tanlangan ism:</span>
+            <span class="chosen-name">—</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <p><strong>Qisqacha izoh:</strong> Start bosilganda ismlar tepadagi panelda tez-tez almashadi va Stop bosilganda tanlangan ism qoladi. Agar ro‘yxat bo‘sh bo‘lsa, Start ishlamaydi.</p>
+        </div>
+      </section>
+
+      <aside class="right-col">
+        <div class="panel-card">
+          <h2>Ismlar paneli (maks 500 ta)</h2>
+
+          <div class="add-controls">
+            <input class="input-name js-input-name" type="text" placeholder="Ism kiriting (Enter bilan qo'shish)">
+            <button class="btn add-btn">Qo'shish</button>
+          </div>
+
+          <div class="bulk-controls">
+            <textarea class="textarea-names" placeholder="Har bir ismni yangi qatorda yozing — Paste qilib ham qo'shishingiz mumkin"></textarea>
+            <div class="bulk-actions">
+              <button class="btn paste-btn">Paste & Qo'shish</button>
+              <button class="btn clear-btn">Tozalash</button>
+            </div>
+          </div>
+
+          <div class="list-header">
+            <span>Ismlar ro'yxati:</span>
+            <span class="count">0</span>/500
+          </div>
+
+          <ul class="names-list js-names-list"></ul>
+
+          <div class="panel-footer">
+            <small class="muted">Ism qo‘shmasangiz Start tugmasi ishlamaydi.</small>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/.script.js"></script>
+</body>
+</html>
